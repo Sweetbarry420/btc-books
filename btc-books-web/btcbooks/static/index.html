@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="btcbooks-token" content="__TOKEN__">
+<title>BTC Books</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/app.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">₿ BTC Books <span class="muted small" id="version"></span></div>
+  <nav id="nav">
+    <a href="#overview">Overview</a>
+    <a href="#wallets">Wallets &amp; sync</a>
+    <a href="#transactions">Transactions</a>
+    <a href="#categorize">Categorize <span class="badge" id="badge-susp"></span></a>
+    <a href="#ledger">Ledger</a>
+    <a href="#lots">Tax lots</a>
+    <a href="#backup">Backup &amp; data</a>
+  </nav>
+  <label class="unit">Show in
+    <select id="unit-select">
+      <option value="sats">sats</option>
+      <option value="btc">BTC</option>
+      <option value="msats">msats</option>
+    </select>
+  </label>
+</header>
+<div id="toast" class="toast hidden"></div>
+<main id="main"><p class="muted">Loading…</p></main>
+<footer class="muted small">Runs only on this computer. Your keys never leave it. <span id="datadir"></span></footer>
+</body>
+</html>

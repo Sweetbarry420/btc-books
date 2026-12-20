@@ -1,0 +1,37 @@
+{
+  "settings": {"id_scope": "wallet"},
+  "wallets": [
+    {"id": "exchange", "name": "Exchange account", "custody": "broker", "form_1099da": "basis_not_reported"},
+    {"id": "cold", "name": "Treasury cold wallet", "custody": "self"},
+    {"id": "ops", "name": "Operating hot wallet", "custody": "self"}
+  ],
+  "standing_orders": [
+    {"wallet": "cold", "method": "hifo", "effective_from": "2025-01-01T00:00:00-06:00"}
+  ],
+  "events": [
+    {"type": "acquire", "time": "2024-01-02T10:00:00-06:00", "wallet": "cold", "txid": "aa01", "vout": 0,
+     "btc": "0.5", "origin": "opening", "cost_usd": "21000.00", "note": "carried in, Rev. Proc. 2024-28 allocation"},
+    {"type": "acquire", "time": "2025-01-15T09:30:00-06:00", "wallet": "exchange", "container": "acct:exchange",
+     "btc": "0.3", "origin": "purchased", "ref": "order-1001", "cost_usd": "29400.00", "fee_usd": "45.00"},
+    {"type": "acquire", "time": "2025-03-10T14:00:00-05:00", "wallet": "exchange", "container": "acct:exchange",
+     "btc": "0.2", "origin": "purchased", "ref": "order-1002", "cost_usd": "16200.00", "fee_usd": "30.00"},
+    {"type": "withdraw", "time": "2025-03-11T08:00:00-05:00", "ref": "wd-77", "container": "acct:exchange",
+     "btc": "0.4", "fee_sats": 2000, "to_wallet": "cold", "to_container": "utxo:bb02:1", "usd_per_btc": "81000"},
+    {"type": "acquire", "time": "2025-04-01T16:00:00-05:00", "wallet": "ops", "txid": "cc03", "vout": 0,
+     "sats": 250000, "origin": "received", "usd_per_btc": "84000", "purpose": "operating",
+     "note": "customer invoice INV-104 paid in BTC"},
+    {"type": "spend_tx", "time": "2025-06-20T11:00:00-05:00", "txid": "dd04", "wallet": "cold",
+     "inputs": ["utxo:aa01:0"],
+     "outputs": [{"vout": 0, "btc": "0.1", "kind": "transfer", "to_wallet": "ops"},
+                 {"vout": 1, "sats": 39998500, "kind": "change"}],
+     "fee_sats": 1500, "usd_per_btc": "104000"},
+    {"type": "spend_tx", "time": "2025-08-05T13:00:00-05:00", "txid": "ee05", "wallet": "ops",
+     "inputs": ["utxo:dd04:0", "utxo:cc03:0"],
+     "outputs": [{"vout": 0, "sats": 2900000, "kind": "external"},
+                 {"vout": 1, "sats": 7348800, "kind": "change"}],
+     "fee_sats": 1200, "usd_per_btc": "114500", "proceeds_usd": "3320.00",
+     "memo": "paid contractor invoice $3,320"},
+    {"type": "sell", "time": "2025-11-03T10:00:00-06:00", "ref": "order-1003", "container": "acct:exchange",
+     "sats": 9998000, "proceeds_usd": "10450.00", "fee_usd": "15.67", "method": "fifo"}
+  ]
+}

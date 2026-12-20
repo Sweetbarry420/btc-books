@@ -1,0 +1,7 @@
+container,wallet,lot_id,quantity_btc
+utxo:bb02:1,cold,L000001,0.10001500
+utxo:bb02:1,cold,L000002,0.19996500
+utxo:bb02:1,cold,L000003,0.10002000
+utxo:dd04:1,cold,L000001,0.39998500
+utxo:ee05:1,ops,L000002,0.07098800
+utxo:ee05:1,ops,L000004,0.00250000

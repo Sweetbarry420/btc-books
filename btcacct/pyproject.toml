@@ -1,0 +1,12 @@
+[project]
+name = "btcacct"
+version = "0.1.0"
+description = "Sat-native double-entry books: watch-only on-chain wallet import"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+btcacct = "btcacct.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = [".", "tests"]

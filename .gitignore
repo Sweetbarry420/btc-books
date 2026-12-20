@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+btc-books-web/browser/dist/
+btc-books-web/browser/dist-hosted/
+*.sqlite

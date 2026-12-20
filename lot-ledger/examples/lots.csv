@@ -1,0 +1,5 @@
+lot_id,origin,origin_ref,origin_date,quantity_btc,cost_usd,remaining_btc,remaining_basis_usd,status,purpose
+L000001,opening,aa01,2024-01-02T10:00:00-06:00,0.50000000,21000.00,0.50000000,21000.00,active,treasury
+L000002,purchased,order-1001,2025-01-15T09:30:00-06:00,0.30000000,29445.00,0.27095300,26594.04,partially_consumed,treasury
+L000003,purchased,order-1002,2025-03-10T14:00:00-05:00,0.20000000,16230.00,0.10002000,8116.62,partially_consumed,treasury
+L000004,received,cc03,2025-04-01T16:00:00-05:00,0.00250000,210.00,0.00250000,210.00,active,operating

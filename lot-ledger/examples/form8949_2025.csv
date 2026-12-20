@@ -1,0 +1,7 @@
+part,box,(a) description,(b) date acquired,(c) date sold,(d) proceeds,(e) cost basis,(f) code,(g) adjustment,(h) gain or loss,txid / ref,lot id,wallet,event,method
+I,H,0.00002000 BTC,01/15/2025,03/11/2025,1.62,1.96,,0.00,-0.34,wd-77,L000002,exchange,fee,fifo
+I,H,0.09998000 BTC,03/10/2025,11/03/2025,10434.33,8113.38,,0.00,2320.95,order-1003,L000003,exchange,sale,fifo
+I,I,0.00001500 BTC,01/15/2025,06/20/2025,1.56,1.47,,0.00,0.09,dd04,L000002,cold,fee,hifo
+I,I,0.02901200 BTC,01/15/2025,08/05/2025,3320.00,2847.53,,0.00,472.47,ee05,L000002,ops,payment,fifo
+I,H,TOTAL,,,10435.95,8115.34,,0.00,2320.61,,,,,
+I,I,TOTAL,,,3321.56,2849.00,,0.00,472.56,,,,,
